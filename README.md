@@ -2,9 +2,21 @@
 
 # sportaza.ltd – International Digital Project
 
-## Sports Information & Multilingual Publishing
+## International Language Editions
 
-sportaza.ltd is an international informational website dedicated to sports, digital entertainment and the online gaming sector.
+sportaza.ltd is a multilingual editorial project providing localized information for international audiences.
+
+- 🇮🇹 [Italiano](https://sportaza.ltd/)
+- 🇬🇧 [English](https://sportaza.ltd/en/)
+- 🇪🇸 [Español](https://sportaza.ltd/es/)
+- 🇩🇪 [Deutsch](https://sportaza.ltd/de/)
+- 🇫🇷 [Français](https://sportaza.ltd/fr/)
+- 🇳🇱 [Nederlands](https://sportaza.ltd/nl/)
+- 🇵🇹 [Português](https://sportaza.ltd/pt/)
+- 🇧🇷 [Português do Brasil](https://sportaza.ltd/br-pt/)
+
+The project's international strategy focuses on multilingual publishing, regional localization, editorial transparency and country-specific information.
+
 
 ## Project Objectives
 
