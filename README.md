@@ -1,3 +1,4 @@
+![sportaza.ltd](./sportaza-ltd-GitHub.jpg)
 
 # sportaza.ltd – International Digital Project
 
